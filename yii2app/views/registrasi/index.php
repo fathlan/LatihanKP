@@ -24,14 +24,26 @@ $this->params['breadcrumbs'][] = $this->title;
         'dataProvider' => $dataProvider,
         'tableOptions' => ['class' => 'table table-striped table-bordered'],
         'columns' => [
-            ['class' => 'yii\grid\SerialColumn'],
+            [
+                'class' => 'yii\grid\SerialColumn',
+                'header' => 'No', // Mengubah nama header kolom SerialColumn menjadi "No"
+            ],
 
-            'id_registrasi',
-            'no_registrasi',
-            'no_rekam_medis',
-            'nama_pasien',
+            [
+                'attribute' => 'id_registrasi',
+                'header' => 'Id Registrasi', // Mengubah nama header kolom id_registrasi
+            ],
+            [
+                'attribute' => 'no_rekam_medis',
+                'header' => 'No Rekamedis', // Mengubah nama header kolom no_rekam_medis
+            ],
+            [
+                'attribute' => 'nama_pasien',
+                'header' => 'Nama Pasien', // Mengubah nama header kolom nama_pasien
+            ],
             [
                 'attribute' => 'tanggal_lahir',
+                'header' => 'Tanggal Lahir', // Mengubah nama header kolom tanggal_lahir
                 'format' => ['date', 'php:d-m-Y'],
             ],
 
